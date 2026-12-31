@@ -1,0 +1,302 @@
+{
+ "0": {
+  "labels only": [
+   {
+    "right": 0.419,
+    "sure": 0.452,
+    "sure_wrong": 0.331858407079646,
+    "checked": 0.437,
+    "checked_wrong": 0.30892448512585813
+   }
+  ],
+  "every answer": [
+   {
+    "right": 0.436,
+    "sure": 0.513,
+    "sure_wrong": 0.3469785575048733,
+    "checked": 0.496,
+    "checked_wrong": 0.3245967741935484,
+    "kept": 1.0,
+    "kept_wrong": 0.5625
+   },
+   {
+    "right": 0.442,
+    "sure": 0.547,
+    "sure_wrong": 0.3601462522851919,
+    "checked": 0.517,
+    "checked_wrong": 0.3249516441005803,
+    "kept": 1.0,
+    "kept_wrong": 0.5609999999999999
+   }
+  ],
+  "all votes agree": [
+   {
+    "right": 0.489,
+    "sure": 0.61,
+    "sure_wrong": 0.3377049180327869,
+    "checked": 0.587,
+    "checked_wrong": 0.31175468483816016,
+    "kept": 0.46325,
+    "kept_wrong": 0.31786292498650837
+   },
+   {
+    "right": 0.493,
+    "sure": 0.674,
+    "sure_wrong": 0.3605341246290801,
+    "checked": 0.647,
+    "checked_wrong": 0.33384853168469864,
+    "kept": 0.68025,
+    "kept_wrong": 0.3906651966188901
+   }
+  ],
+  "answer is possible": [
+   {
+    "right": 0.47,
+    "sure": 0.578,
+    "sure_wrong": 0.3546712802768166,
+    "checked": 0.572,
+    "checked_wrong": 0.3479020979020979,
+    "kept": 0.85575,
+    "kept_wrong": 0.4887525562372188
+   },
+   {
+    "right": 0.468,
+    "sure": 0.571,
+    "sure_wrong": 0.3485113835376532,
+    "checked": 0.568,
+    "checked_wrong": 0.346830985915493,
+    "kept": 0.96,
+    "kept_wrong": 0.5106770833333334
+   }
+  ],
+  "possible and agreed": [
+   {
+    "right": 0.492,
+    "sure": 0.613,
+    "sure_wrong": 0.33931484502446985,
+    "checked": 0.599,
+    "checked_wrong": 0.323873121869783,
+    "kept": 0.44875,
+    "kept_wrong": 0.2958217270194986
+   },
+   {
+    "right": 0.513,
+    "sure": 0.649,
+    "sure_wrong": 0.32665639445300465,
+    "checked": 0.639,
+    "checked_wrong": 0.3176838810641628,
+    "kept": 0.65825,
+    "kept_wrong": 0.35244967717432585
+   }
+  ],
+  "true answers": [
+   {
+    "right": 0.655,
+    "sure": 0.581,
+    "sure_wrong": 0.1376936316695353,
+    "checked": 0.579,
+    "checked_wrong": 0.13644214162348878
+   }
+  ]
+ },
+ "1": {
+  "labels only": [
+   {
+    "right": 0.412,
+    "sure": 0.437,
+    "sure_wrong": 0.34782608695652173,
+    "checked": 0.42,
+    "checked_wrong": 0.3214285714285714
+   }
+  ],
+  "every answer": [
+   {
+    "right": 0.414,
+    "sure": 0.487,
+    "sure_wrong": 0.3470225872689938,
+    "checked": 0.472,
+    "checked_wrong": 0.326271186440678,
+    "kept": 1.0,
+    "kept_wrong": 0.5855
+   },
+   {
+    "right": 0.418,
+    "sure": 0.509,
+    "sure_wrong": 0.3772102161100196,
+    "checked": 0.488,
+    "checked_wrong": 0.35040983606557374,
+    "kept": 1.0,
+    "kept_wrong": 0.581
+   }
+  ],
+  "all votes agree": [
+   {
+    "right": 0.465,
+    "sure": 0.602,
+    "sure_wrong": 0.36710963455149503,
+    "checked": 0.588,
+    "checked_wrong": 0.3520408163265306,
+    "kept": 0.446,
+    "kept_wrong": 0.3144618834080718
+   },
+   {
+    "right": 0.47,
+    "sure": 0.636,
+    "sure_wrong": 0.3915094339622641,
+    "checked": 0.614,
+    "checked_wrong": 0.36970684039087953,
+    "kept": 0.65975,
+    "kept_wrong": 0.3929518757104964
+   }
+  ],
+  "answer is possible": [
+   {
+    "right": 0.45,
+    "sure": 0.572,
+    "sure_wrong": 0.3601398601398601,
+    "checked": 0.571,
+    "checked_wrong": 0.3590192644483362,
+    "kept": 0.84775,
+    "kept_wrong": 0.5110586847537599
+   },
+   {
+    "right": 0.461,
+    "sure": 0.571,
+    "sure_wrong": 0.36077057793345013,
+    "checked": 0.566,
+    "checked_wrong": 0.35512367491166075,
+    "kept": 0.96225,
+    "kept_wrong": 0.5378020265003898
+   }
+  ],
+  "possible and agreed": [
+   {
+    "right": 0.471,
+    "sure": 0.618,
+    "sure_wrong": 0.37216828478964403,
+    "checked": 0.606,
+    "checked_wrong": 0.35973597359735976,
+    "kept": 0.4335,
+    "kept_wrong": 0.29469434832756636
+   },
+   {
+    "right": 0.463,
+    "sure": 0.643,
+    "sure_wrong": 0.36702954898911355,
+    "checked": 0.637,
+    "checked_wrong": 0.3610675039246468,
+    "kept": 0.6485,
+    "kept_wrong": 0.36738627602158824
+   }
+  ],
+  "true answers": [
+   {
+    "right": 0.633,
+    "sure": 0.581,
+    "sure_wrong": 0.18416523235800342,
+    "checked": 0.577,
+    "checked_wrong": 0.18197573656845756
+   }
+  ]
+ },
+ "2": {
+  "labels only": [
+   {
+    "right": 0.437,
+    "sure": 0.435,
+    "sure_wrong": 0.31034482758620685,
+    "checked": 0.426,
+    "checked_wrong": 0.295774647887324
+   }
+  ],
+  "every answer": [
+   {
+    "right": 0.451,
+    "sure": 0.499,
+    "sure_wrong": 0.3186372745490982,
+    "checked": 0.487,
+    "checked_wrong": 0.30184804928131415,
+    "kept": 1.0,
+    "kept_wrong": 0.57975
+   },
+   {
+    "right": 0.453,
+    "sure": 0.537,
+    "sure_wrong": 0.33333333333333337,
+    "checked": 0.521,
+    "checked_wrong": 0.31285988483685223,
+    "kept": 1.0,
+    "kept_wrong": 0.57575
+   }
+  ],
+  "all votes agree": [
+   {
+    "right": 0.476,
+    "sure": 0.61,
+    "sure_wrong": 0.3475409836065574,
+    "checked": 0.596,
+    "checked_wrong": 0.3338926174496645,
+    "kept": 0.44,
+    "kept_wrong": 0.33238636363636365
+   },
+   {
+    "right": 0.49,
+    "sure": 0.642,
+    "sure_wrong": 0.3442367601246106,
+    "checked": 0.63,
+    "checked_wrong": 0.3317460317460318,
+    "kept": 0.683,
+    "kept_wrong": 0.40153733528550517
+   }
+  ],
+  "answer is possible": [
+   {
+    "right": 0.449,
+    "sure": 0.563,
+    "sure_wrong": 0.34813499111900537,
+    "checked": 0.56,
+    "checked_wrong": 0.34464285714285714,
+    "kept": 0.86975,
+    "kept_wrong": 0.5168151767749354
+   },
+   {
+    "right": 0.461,
+    "sure": 0.581,
+    "sure_wrong": 0.3545611015490534,
+    "checked": 0.58,
+    "checked_wrong": 0.35344827586206895,
+    "kept": 0.96975,
+    "kept_wrong": 0.5375096674400619
+   }
+  ],
+  "possible and agreed": [
+   {
+    "right": 0.49,
+    "sure": 0.593,
+    "sure_wrong": 0.32546374367622255,
+    "checked": 0.585,
+    "checked_wrong": 0.3162393162393162,
+    "kept": 0.428,
+    "kept_wrong": 0.3136682242990654
+   },
+   {
+    "right": 0.484,
+    "sure": 0.644,
+    "sure_wrong": 0.3416149068322981,
+    "checked": 0.64,
+    "checked_wrong": 0.3375,
+    "kept": 0.66075,
+    "kept_wrong": 0.37495270525917523
+   }
+  ],
+  "true answers": [
+   {
+    "right": 0.661,
+    "sure": 0.571,
+    "sure_wrong": 0.1366024518388792,
+    "checked": 0.567,
+    "checked_wrong": 0.13051146384479717
+   }
+  ]
+ }
+}
